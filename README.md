@@ -7,3 +7,5 @@ eZTidy included
  * Template operator : tidy()
  * Class for use in your code : eZTidy
  * Output filter (require eZ Publish 4.1.x)
+
+**Official status:** Officially Approved for Exponential 6.
